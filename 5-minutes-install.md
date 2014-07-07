@@ -1,0 +1,46 @@
+# 5 minutes install
+
+These are the instructions for how to build a SchedJoules calendar store app within 5 minutes. This tutorial uses Eclipse but Android Studio or other IDEs should work as well.  The following commands assume that your workspace is located in `~/workspace`.
+
+# Before you start the clock
+
+Before you begin please make sure you've
+
+* properly set up Eclipse (or any other IDE),
+* properly configured the Android Development Tools [http://developer.android.com/tools/sdk/eclipse-adt.html](ADT Plugin) for your IDE,
+* installed a GIT plugin for your IDE or you know how to use the `git` shell command,
+* received your SchedJoules API Token,
+* found your Play Store license key.
+
+Also make sure you have a working internet connection.
+
+# Step 1: Clone the SDK
+
+First, clone the SchedJoules Android SDK and all submodules into your workspace. The clone URL is `https://github.com/schedjoules/Android-SDK.git`.
+
+```
+cd ~/workspace
+git clone https://github.com/schedjoules/Android-SDK.git
+cd Android-SDK
+git submodule init
+git submodule update
+```
+
+# Step 2: Create the App Project
+
+The easiest way to create an app is by copying the existing Demo project.
+
+# Step 3: Configure the App
+
+## Replace icon files
+
+Ensure that you replace all `ic_launcher.png` files in all `drawable-*` directories and the `miniicon.png` in `drawable`. If you choose a different file name for the icons, don't forget to update `res/xml/authenticator.xml` and your `AndroidManifest.xml`.
+
+# Congratulations
+
+Congratulations, your SchedJoules calendar store app is now ready to run. Before you can publish it you still need to do a few things:
+
+* properly obfuscate API Token and Play Store license key. These keys should not appear in plain text in your final build, so ensure you obfuscate them somehow. Consider to use [http://www.saikoa.com/dexguard](DexGuard)
+* upload In-App Products
+
+
