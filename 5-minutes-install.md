@@ -18,6 +18,8 @@ Also make sure you have a working internet connection.
 
 First, clone the SchedJoules Android SDK and all submodules into your workspace. The clone URL is `https://github.com/schedjoules/Android-SDK.git`.
 
+### On the command line
+
 ```
 cd ~/workspace
 git clone https://github.com/schedjoules/Android-SDK.git
@@ -25,6 +27,44 @@ cd Android-SDK
 git submodule init
 git submodule update
 ```
+
+### In Eclipse
+
+Open Git view and choose to clone an existing repository
+
+![alt text](https://raw.githubusercontent.com/schedjoules/Android-SDK/master/5-minutes-install/import1.png "Open Git View and choose to clone an existing repository")
+
+Enter (or copy & paste: `https://github.com/schedjoules/Android-SDK.git`) the location of the SchedJoules Android SDK
+
+![alt text](https://raw.githubusercontent.com/schedjoules/Android-SDK/master/5-minutes-install/import2.png "Enter the location of the SchedJoules Android SDK")
+
+Hit "Next"
+
+![alt text](https://raw.githubusercontent.com/schedjoules/Android-SDK/master/5-minutes-install/import3.png "Hit next")
+
+Finish, but don't forget to clone submodules as well.
+
+![alt text](https://raw.githubusercontent.com/schedjoules/Android-SDK/master/5-minutes-install/import4_h.png "Finish, but don't forget to clone submodules as well")
+
+Import projects from this repository.
+
+![alt text](https://raw.githubusercontent.com/schedjoules/Android-SDK/master/5-minutes-install/import5.png "Import projects from this repository.")
+
+...
+
+![alt text](https://raw.githubusercontent.com/schedjoules/Android-SDK/master/5-minutes-install/import6.png)
+
+Select the projects `color-picker` and `SchedJoules-SDK`, you won't need the other projects.
+
+![alt text](https://raw.githubusercontent.com/schedjoules/Android-SDK/master/5-minutes-install/import7.png "Select the projects color-picker and SchedJoules-SDK")
+
+Update the Android Support Library for both projects.
+
+![alt text](https://raw.githubusercontent.com/schedjoules/Android-SDK/master/5-minutes-install/import8.png "Update the Android Support Library for both projects")
+
+If you still have error markers, you may have to clean the project.
+
+![alt text](https://raw.githubusercontent.com/schedjoules/Android-SDK/master/5-minutes-install/import9.png "If you still have error markers, you may have to clean the project")
 
 # Step 2: Create the App Project
 
