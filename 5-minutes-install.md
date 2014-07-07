@@ -7,7 +7,7 @@ These are the instructions for how to build a SchedJoules calendar store app wit
 Before you begin please make sure you've
 
 * properly set up Eclipse (or any other IDE),
-* properly configured the Android Development Tools [http://developer.android.com/tools/sdk/eclipse-adt.html](ADT Plugin) for your IDE,
+* properly configured the Android Development Tools [ADT Plugin](http://developer.android.com/tools/sdk/eclipse-adt.html) for your IDE,
 * installed a GIT plugin for your IDE or you know how to use the `git` shell command,
 * received your SchedJoules API Token,
 * found your Play Store license key.
@@ -40,7 +40,7 @@ Ensure that you replace all `ic_launcher.png` files in all `drawable-*` director
 
 Congratulations, your SchedJoules calendar store app is now ready to run. Before you can publish it you still need to do a few things:
 
-* properly obfuscate API Token and Play Store license key. These keys should not appear in plain text in your final build, so ensure you obfuscate them somehow. Consider to use [http://www.saikoa.com/dexguard](DexGuard)
+* properly obfuscate API Token and Play Store license key. These keys should not appear in plain text in your final build, so ensure you obfuscate them somehow. Consider to use [DexGuard](http://www.saikoa.com/dexguard)
 * upload In-App Products
 
 
