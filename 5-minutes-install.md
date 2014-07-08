@@ -21,7 +21,9 @@ First, clone the SchedJoules Android SDK and all submodules into your workspace.
 ### On the command line
 
 ```
-cd ~/workspace
+cd
+mkdir SchedJoules
+cd SchedJoules
 git clone https://github.com/schedjoules/Android-SDK.git
 cd Android-SDK
 git submodule init
