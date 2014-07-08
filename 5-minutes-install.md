@@ -1,12 +1,12 @@
 # 5 minutes install
 
-These are the instructions for how to build a SchedJoules calendar store app within 5 minutes. This tutorial uses Eclipse but Android Studio or other IDEs should work as well.  The following commands assume that your workspace is located in `~/workspace`.
+These are the instructions for how to build a SchedJoules calendar store app within 5 minutes. This tutorial uses Eclipse but Android Studio or other IDEs should work as well.  The following commands assume that your SchedJoules workspace is located in `~/SchedJoules`.
 
 # Before you start the clock
 
 Before you begin please make sure you've
 
-* properly set up Eclipse (or any other IDE),
+* properly set up Eclipse (or any other IDE with support for Android development),
 * properly configured the Android Development Tools [ADT Plugin](http://developer.android.com/tools/sdk/eclipse-adt.html) for your IDE,
 * installed a GIT plugin for your IDE or you know how to use the `git` shell command,
 * received your SchedJoules API Token,
@@ -20,6 +20,8 @@ First, clone the SchedJoules Android SDK and all submodules into your workspace.
 
 ### On the command line
 
+Just go to your workspace and clone the repository. Don't forget to update the submodules as well.
+
 ```
 cd
 mkdir SchedJoules
@@ -29,6 +31,8 @@ cd Android-SDK
 git submodule init
 git submodule update
 ```
+
+Now import the projects `SchedJoules-SDK` and `color-picker` in your IDE.
 
 ### In Eclipse
 
