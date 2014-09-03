@@ -1,3 +1,5 @@
+The SDK requires several permissions to work properly. Here is the list of all permission and why it needs them:
+
 #### android.permission.INTERNET
 To access the SchedJoules API and to download the calendar data.
 
