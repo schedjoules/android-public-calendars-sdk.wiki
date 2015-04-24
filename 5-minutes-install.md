@@ -86,6 +86,7 @@ Ensure that you replace all `ic_launcher.png` files in all `drawable-*` director
 
 Congratulations, your SchedJoules calendar store app is now ready to run. Before you can publish it you still need to do a few things:
 
+
 * properly obfuscate API Token and Play Store license key. These keys should not appear in plain text in your final build, so ensure you obfuscate them properly. Consider to use [DexGuard](http://www.saikoa.com/dexguard)
 * upload In-App Products
 
